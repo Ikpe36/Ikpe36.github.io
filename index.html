@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKPEVISIONWORLD | Digital Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+
+        .logo-svg {
+            width: 32px;
+            height: 32px;
+            fill: #4c51bf;
+        }
+        .two-crossed-fingers {
+            width: 3rem;
+            height: 3rem;
+            fill: #435489;
+        }
+        .two-crossed-fingers-path {
+            stroke: currentColor;
+            stroke-width: 4;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md rounded-b-xl p-4 md:p-6 sticky top-0 z-50">
+        <div class="container mx-auto flex items-center justify-between">
+            <a href="#hero" class="flex items-center space-x-2">
+                <svg class="two-crossed-fingers" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path class="two-crossed-fingers-path" d="M12 22s8-4.5 8-12c0-4.418-3.582-8-8-8s-8 3.582-8 8c0 7.5 8 12 8 12zM12 22v-12"/>
+                    <path class="two-crossed-fingers-path" d="M16 12l-4-4-4 4"/>
+                    <path class="two-crossed-fingers-path" d="M8 12c0-2.21 1.79-4 4-4s4 1.79 4 4"/>
+                    <path class="two-crossed-fingers-path" d="M12 8v4"/>
+                </svg>
+                <span class="text-2xl font-bold text-gray-900">IKPEVISIONWORLD</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-lg font-semibold">
+                <a href="#services" class="hover:text-blue-600 transition-colors duration-300">Services</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 md:py-16">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-20 bg-gray-100 rounded-3xl shadow-lg mb-16">
+            <div class="max-w-4xl mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Your Vision, Our Expertise, <br> <span class="text-blue-600">Digital Success.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                    We turn your ideas into impactful digital realities. From social media to software development, we're your partner in growth.
+                </p>
+                <a href="#services" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300 transform hover:scale-105">
+                    Explore Our Services
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    We offer a comprehensive suite of digital and business solutions to help your company thrive.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Social Media Content -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Social Media Content</h3>
+                    <p class="text-gray-600">
+                        Engage your audience with captivating content tailored for all major social media platforms, from captivating visuals to compelling narratives.
+                    </p>
+                </div>
+                
+                <!-- Service 2: Social Media Ad Campaigns -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Social Media Ad Campaigns</h3>
+                    <p class="text-gray-600">
+                        Reach your target customers and drive conversions with expertly managed, data-driven ad campaigns on platforms like Facebook, Instagram, and TikTok.
+                    </p>
+                </div>
+
+                <!-- Service 3: Online Ad Campaigns -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9h-6m6 0a9 9 0 01-9 9m-9-9a9 9 0 019 9m-9-9h6m-6 0a9 9 0 00-9 9" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Online Ad Campaigns</h3>
+                    <p class="text-gray-600">
+                        Maximize your online visibility and return on investment with strategic search engine marketing (SEM) and display advertising.
+                    </p>
+                </div>
+
+                <!-- Service 4: PR & Communication -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 01-2 2H7a2 2 01-2-2m2 0V7a2 2 012-2h6a2 2 012 2v4m-2 4v6m2-6a2 2 001-2-2v-4m-2 4v-4m-2-4v4m-2 4V7a2 2 001-2-2H9a2 2 001-2 2v4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">PR & Communication</h3>
+                    <p class="text-gray-600">
+                        Craft a compelling public image and manage your brand's narrative with effective public relations and strategic communication plans.
+                    </p>
+                </div>
+
+                <!-- Service 5: Website Building -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-4m-4 4L6 16m8 4l4-4m-4 4L16 16m-4-8a4 4 010 8 4 4 000-8z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Website Building</h3>
+                    <p class="text-gray-600">
+                        Get a stunning, high-performing website that is both beautiful and functional, built to convert visitors into customers.
+                    </p>
+                </div>
+
+                <!-- Service 6: Work with Influencers -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2c-3.86 0-7 3.14-7 7s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zM12 14v4M12 22v-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Influencer Marketing</h3>
+                    <p class="text-gray-600">
+                        Connect with the right influencers to amplify your brand's reach and build authentic relationships with your target audience.
+                    </p>
+                </div>
+
+                <!-- Service 7: Mobile App Building -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18V6m-6 6h12M9 18h6" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Mobile App Building</h3>
+                    <p class="text-gray-600">
+                        Bring your ideas to life with a custom-built mobile app. We handle everything from design to development for a seamless user experience.
+                    </p>
+                </div>
+                
+                <!-- Service 8: Software Development -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Software Development</h3>
+                    <p class="text-gray-600">
+                        Power your business with custom software solutions designed to optimize operations, improve efficiency, and support your unique needs.
+                    </p>
+                </div>
+
+                <!-- Service 9: Business Consulting -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center mb-4 text-blue-600">
+                        <svg class="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Business Consulting</h3>
+                    <p class="text-gray-600">
+                        Gain a competitive edge with strategic business guidance. We help you identify opportunities and build a roadmap for long-term success.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Let's Work Together</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Ready to turn your vision into a reality? Contact us to discuss your project.
+                </p>
+            </div>
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 transition-colors duration-300">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 transition-colors duration-300">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 transition-colors duration-300"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg shadow-md hover:bg-blue-700 transition-colors duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                    <p id="formMessage" class="mt-4 text-center text-sm font-medium text-green-600"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 rounded-t-xl mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">Contact: moses362025@outlook.com</p>
+            <p class="mt-2 text-sm text-gray-500">All rights reserved &copy; 2025 IKPEVISIONWORLD</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Handle form submission
+            const contactForm = document.getElementById('contactForm');
+            const formMessage = document.getElementById('formMessage');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                contactForm.reset();
+            });
+        });
+    </script>
+
+</body>
+</html>
